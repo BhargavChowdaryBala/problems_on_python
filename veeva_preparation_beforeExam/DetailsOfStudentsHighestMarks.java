@@ -15,10 +15,6 @@ class Student {
         this.marks = marks;
         this.cgpa = cgpa;
     }
-
-
-
-    
     @Override
     public String toString() {
         return "Roll Number = " + rollNumber +
