@@ -16,6 +16,9 @@ public class SubArrrayWithSumK {
         }
         if(s==k)c++;
         i++;
+
+
+
         
         
     }
