@@ -15,12 +15,7 @@ public class SubArrrayWithSumK {
             j++;
         }
         if(s==k)c++;
-        i++;
-
-
-
-        
-        
+        i++;  
     }
     System.out.println(c);
     }
