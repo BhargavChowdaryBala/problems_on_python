@@ -15,8 +15,6 @@ class Student {
         this.cgpa = cgpa;
     }
 
-
-
     
     @Override
     public String toString() {
