@@ -23,6 +23,9 @@ class Student {
     }
 }
 
+
+
+
 public class DetailsOfStudentsHighestMarks {
 
     public static void main(String[] args) {
