@@ -25,9 +25,6 @@ class Student {
     }
 }
 
-
-
-
 public class DetailsOfStudentsUsingBranch{
 
     public static void main(String[] args) {
