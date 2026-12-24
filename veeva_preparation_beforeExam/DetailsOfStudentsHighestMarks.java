@@ -22,13 +22,6 @@ class Student {
                ", CGPA = " + cgpa;
     }
 }
-
-
-
-
-
-
-
 public class DetailsOfStudentsHighestMarks {
 
     public static void main(String[] args) {
