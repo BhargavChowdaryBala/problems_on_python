@@ -21,6 +21,10 @@ class Student {
                ", Marks = " + marks +
                ", CGPA = " + cgpa;
     }
+
+
+
+    
 }
 public class DetailsOfStudentsHighestMarks {
 
