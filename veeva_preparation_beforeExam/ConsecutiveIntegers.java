@@ -19,6 +19,9 @@ public class ConsecutiveIntegers {
                 c++;
             }
         }
+
+
+        
         
         System.out.println("sum : "+sum);
         System.out.println("avg is :" +sum/c );
